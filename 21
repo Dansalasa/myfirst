@@ -1,0 +1,24 @@
+print("Hello World")
+name = input("Shigar da sunanka: ")
+print("Sannu", name)
+age = input("Shekarunka nawa? ")
+print("Shekarunka:", age)
+x = input("Lamba ta farko: ")
+y = input("Lamba ta biyu: ")
+
+print(x)
+print(y)
+x = int(input("Lamba ta farko: "))
+y = int(input("Lamba ta biyu: "))
+
+print(x + y)
+age = int(input("Shekarunka nawa? "))
+
+if age >= 18:
+    print("Kai babba ne")
+else:
+    print("Kai yaro ne")
+name = input("Sunanka: ")
+
+for i in range(3):
+    print("Sannu", name)
